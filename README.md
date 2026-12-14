@@ -37,12 +37,12 @@ npx --yes allure-commandline@2 open target/allure-report
 - Secrets (e.g. `PASSWORD`) go in Settings → Secrets and variables → Actions, then `env: PASSWORD: ${{ secrets.PASSWORD }}` on the test step.
 - Public practice sites used: saucedemo.com.
 
-The Pro framework (video 8) ships with this CI already wired up, plus a lint/typecheck gate, 2-shard runs, and merged HTML + Allure reports: https://swtestprecision.gumroad.com
+The Pro framework (video 8) ships with this CI already wired up, plus a lint/typecheck gate, 2-shard runs, and merged HTML + Allure reports: https://softwaretestprecision.com/templates
 
 ---
 
 ## Software Test Precision
 - 📺 YouTube: https://www.youtube.com/@softwaretestprecision
-- 🧰 Templates & starter frameworks: https://swtestprecision.gumroad.com
+- 🧰 Templates & starter frameworks: https://softwaretestprecision.com/templates
 
 License: MIT (see `LICENSE`).
